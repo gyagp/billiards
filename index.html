@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>美式 8 球 · 12 档 72 关阶梯练习图解</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div class="layout-shell">
+    <!-- Left Sidebar: All 12 Tiers & 72 Goals -->
+    <aside class="sidebar" aria-label="全部关卡列表">
+      <div class="sidebar-brand">
+        <div class="eight-ball-icon">8</div>
+        <div>
+          <h1>美式 8 球进阶练习</h1>
+          <p>12 档 · 72 关 · 循序渐进</p>
+        </div>
+      </div>
+
+      <div id="sidebarList" class="sidebar-list"></div>
+    </aside>
+
+    <!-- Right Main Workspace -->
+    <main class="main-pane">
+      <!-- Tier Milestone Banner -->
+      <div id="tierBanner" class="tier-banner"></div>
+
+      <!-- Focused Content: 2D Table + Step-by-step Practice Card -->
+      <div class="content-stack">
+        <!-- 2D Table Blueprint Card -->
+        <section class="card table2d-card">
+          <div class="card-top">
+            <div>
+              <h2 id="tableTitle">2D 摆球与路线图</h2>
+              <p class="sub-caption">金线 = 瞄准方向 · 白虚线 = 进球线 · 蓝/黄线 = 撞击后白球路线</p>
+            </div>
+            <div class="action-btns">
+              <button type="button" id="reset2DBtn" class="btn-secondary btn-sm">重置图示</button>
+              <button type="button" id="play2DBtn" class="btn-primary btn-sm">▶ 2D 动态演示</button>
+            </div>
+          </div>
+
+          <div class="canvas2d-wrap">
+            <canvas id="table2DCanvas"></canvas>
+          </div>
+
+          <!-- At-a-glance Shot Spec Bar -->
+          <div class="shot-spec-bar">
+            <div class="hit-point-box">
+              <div class="mini-cue-ball" title="推荐母球击点">
+                <div class="mini-cross-h"></div>
+                <div class="mini-cross-v"></div>
+                <div class="mini-safe-ring"></div>
+                <div id="hitDot" class="mini-hit-dot"></div>
+              </div>
+              <div>
+                <div class="spec-label">推荐母球击点</div>
+                <strong id="specHitPoint">正中杆</strong>
+              </div>
+            </div>
+
+            <div class="spec-divider"></div>
+
+            <div class="spec-item">
+              <div class="spec-label">切角 / 薄厚参照</div>
+              <strong id="specCutAngle">0° · 正直球</strong>
+            </div>
+
+            <div class="spec-divider"></div>
+
+            <div class="spec-item">
+              <div class="spec-label">建议发力</div>
+              <strong id="specPower">5 分力 · 中等穿透</strong>
+              <div id="powerDots" class="power-dots"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Practice Steps Card -->
+        <article id="goalCard" class="card focus-card"></article>
+
+        <!-- Principle Diagram Fold -->
+        <details class="card diagram-fold">
+          <summary class="fold-summary">
+            <span>查看本档技术原理图解（站位 / 假想球 / 杆法 / 倒推）</span>
+            <span class="tag">点击展开</span>
+          </summary>
+          <div class="diagram-frame">
+            <img id="goalDiagramImg" src="" alt="台球技术图解" />
+          </div>
+        </details>
+      </div>
+    </main>
+  </div>
+
+  <!-- Pure static browser scripts: zero npm, zero bundler, double-click ready -->
+  <script src="./src/data/curriculum.js"></script>
+  <script src="./src/diagram/Table2DView.js"></script>
+  <script src="./src/main.js"></script>
+</body>
+</html>

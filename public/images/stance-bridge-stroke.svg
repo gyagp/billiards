@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 460" width="1160" height="460" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="bgCream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EFE9DB"/>
+    </linearGradient>
+    <linearGradient id="feltGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F7A57"/>
+      <stop offset="100%" stop-color="#09523A"/>
+    </linearGradient>
+    <linearGradient id="cueWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8D4B0"/>
+      <stop offset="60%" stop-color="#C89B62"/>
+      <stop offset="100%" stop-color="#5C3A21"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#DFD7C5" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D6E4F"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1160" height="460" rx="16" fill="url(#bgCream)"/>
+  <rect width="1160" height="460" rx="16" fill="url(#grid)" opacity="0.65"/>
+
+  <!-- Header -->
+  <text x="32" y="40" font-size="20" font-weight="700" fill="#1C242B">L0-L1 基本功图解：站位、手架与钟摆式运杆力学</text>
+  <text x="32" y="62" font-size="13" fill="#5A6670">一切准度与发力的底层基础：先固定身体结构与小臂钟摆轨迹，再追求出杆速度</text>
+
+  <!-- PANEL 1: STANCE -->
+  <g transform="translate(24, 82)">
+    <rect width="356" height="354" rx="12" fill="#FFFFFF" stroke="#D8D0BE" stroke-width="1.5"/>
+    <rect width="356" height="36" rx="12" fill="#132A23"/>
+    <rect y="20" width="356" height="16" fill="#132A23"/>
+    <text x="16" y="24" font-size="14" font-weight="700" fill="#F8FAFC">1. 三点一线站位（俯视）</text>
+
+    <!-- Shot line -->
+    <line x1="178" y1="54" x2="178" y2="316" stroke="#D97706" stroke-width="2" stroke-dasharray="6,5"/>
+    <text x="186" y="70" font-size="11" font-weight="600" fill="#B45309">瞄准基准线</text>
+
+    <!-- Cue stick -->
+    <rect x="174" y="96" width="8" height="205" rx="3" fill="url(#cueWood)" stroke="#6B4423" stroke-width="0.8"/>
+    <rect x="174" y="92" width="8" height="6" rx="1" fill="#2563EB"/>
+
+    <!-- Cue ball -->
+    <circle cx="178" cy="76" r="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+    <circle cx="175" cy="73" r="3" fill="#E2E8F0"/>
+
+    <!-- Feet (Right handed player) -->
+    <!-- Back foot (right foot) centered on shot line -->
+    <g transform="translate(178, 286) rotate(12)">
+      <ellipse cx="0" cy="0" rx="13" ry="26" fill="#0D6E4F" opacity="0.2" stroke="#0D6E4F" stroke-width="2"/>
+      <text x="-10" y="4" font-size="11" font-weight="700" fill="#0D6E4F">右脚</text>
+    </g>
+    <!-- Front foot (left foot) stepped forward & left ~45 deg -->
+    <g transform="translate(114, 212) rotate(-35)">
+      <ellipse cx="0" cy="0" rx="13" ry="26" fill="#0D6E4F" opacity="0.2" stroke="#0D6E4F" stroke-width="2"/>
+      <text x="-10" y="4" font-size="11" font-weight="700" fill="#0D6E4F">左脚</text>
+    </g>
+
+    <!-- Body / torso ellipse -->
+    <ellipse cx="148" cy="216" rx="34" ry="52" transform="rotate(-18 148 216)" fill="#1E293B" opacity="0.1" stroke="#334155" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+    <!-- Head / Chin over cue -->
+    <circle cx="178" cy="182" r="22" fill="#FDE68A" stroke="#92400E" stroke-width="2"/>
+    <text x="167" y="186" font-size="11" font-weight="700" fill="#78350F">下巴</text>
+
+    <!-- Bridge hand on cue -->
+    <circle cx="178" cy="128" r="10" fill="#0D6E4F" stroke="#064E3B" stroke-width="1.5"/>
+    <!-- Grip hand on cue -->
+    <circle cx="178" cy="242" r="10" fill="#D97706" stroke="#92400E" stroke-width="1.5"/>
+
+    <!-- Annotations -->
+    <line x1="188" y1="128" x2="226" y2="128" stroke="#0D6E4F" stroke-width="1.2"/>
+    <text x="230" y="132" font-size="11" fill="#1E293B">手架距母球 20-25cm</text>
+
+    <line x1="200" y1="182" x2="226" y2="182" stroke="#92400E" stroke-width="1.2"/>
+    <text x="230" y="180" font-size="11" fill="#1E293B">主视眼与下巴</text>
+    <text x="230" y="195" font-size="11" fill="#1E293B">贴近球杆正上方</text>
+
+    <line x1="188" y1="242" x2="226" y2="242" stroke="#B45309" stroke-width="1.2"/>
+    <text x="230" y="246" font-size="11" fill="#1E293B">后手大臂自然下垂</text>
+
+    <line x1="194" y1="286" x2="226" y2="286" stroke="#0D6E4F" stroke-width="1.2"/>
+    <text x="230" y="284" font-size="11" fill="#1E293B">后脚脚尖压在</text>
+    <text x="230" y="299" font-size="11" fill="#1E293B">击球延长线上</text>
+
+    <rect x="16" y="318" width="324" height="26" rx="6" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="26" y="335" font-size="11.5" font-weight="600" fill="#065F46">关键检验：站稳后身体重心 50/50，俯身不晃动</text>
+  </g>
+
+  <!-- PANEL 2: OPEN VS CLOSED BRIDGE -->
+  <g transform="translate(402, 82)">
+    <rect width="356" height="354" rx="12" fill="#FFFFFF" stroke="#D8D0BE" stroke-width="1.5"/>
+    <rect width="356" height="36" rx="12" fill="#132A23"/>
+    <rect y="20" width="356" height="16" fill="#132A23"/>
+    <text x="16" y="24" font-size="14" font-weight="700" fill="#F8FAFC">2. 开放式 V 型手架 vs 封闭式手架</text>
+
+    <!-- Top Half: Open V Bridge -->
+    <rect x="16" y="48" width="324" height="126" rx="8" fill="url(#feltGrad)"/>
+    <text x="28" y="68" font-size="13" font-weight="700" fill="#FEF3C7">开放式手架（Open V-Bridge）· L0-L2 首选</text>
+    <!-- Hand silhouette open V -->
+    <path d="M 54 156 Q 68 124 98 118 Q 112 114 126 126 L 146 144 Q 160 156 178 156 Z" fill="#F3C6A5" stroke="#8C5A3C" stroke-width="1.8"/>
+    <!-- Thumb pressed against knuckle forming V groove -->
+    <path d="M 102 126 Q 116 108 134 118 Q 124 134 106 136 Z" fill="#E6B08A" stroke="#8C5A3C" stroke-width="1.6"/>
+    <!-- Cue cross section resting in V -->
+    <circle cx="115" cy="112" r="9" fill="#E8D4B0" stroke="#5C3A21" stroke-width="2"/>
+    <circle cx="115" cy="112" r="2.5" fill="#5C3A21"/>
+    <!-- V highlight -->
+    <path d="M 98 104 L 115 122 L 132 104" fill="none" stroke="#FBBF24" stroke-width="2.2" stroke-dasharray="3,2"/>
+    <text x="192" y="100" font-size="11.5" fill="#ECFDF5">• 拇指紧贴食指根形成 V 槽</text>
+    <text x="192" y="120" font-size="11.5" fill="#ECFDF5">• 视野开阔，便于观察准度</text>
+    <text x="192" y="140" font-size="11.5" fill="#ECFDF5">• 手掌根与指尖稳稳压台呢</text>
+    <text x="192" y="160" font-size="11" fill="#A7F3D0">适用：80% 中轻力常规球</text>
+
+    <!-- Bottom Half: Closed Bridge -->
+    <rect x="16" y="186" width="324" height="126" rx="8" fill="url(#feltGrad)"/>
+    <text x="28" y="206" font-size="13" font-weight="700" fill="#FEF3C7">封闭式手架（Closed Bridge）· 强力/低杆必备</text>
+    <!-- Hand silhouette closed loop -->
+    <path d="M 52 294 Q 70 258 104 252 Q 134 248 164 294 Z" fill="#F3C6A5" stroke="#8C5A3C" stroke-width="1.8"/>
+    <!-- Index finger wrapping around cue -->
+    <circle cx="115" cy="248" r="14" fill="none" stroke="#F3C6A5" stroke-width="7"/>
+    <circle cx="115" cy="248" r="14" fill="none" stroke="#8C5A3C" stroke-width="1.6"/>
+    <!-- Cue inside loop -->
+    <circle cx="115" cy="248" r="8.5" fill="#E8D4B0" stroke="#5C3A21" stroke-width="2"/>
+    <circle cx="115" cy="248" r="2.5" fill="#5C3A21"/>
+    <!-- Ring highlight -->
+    <circle cx="115" cy="248" r="18" fill="none" stroke="#FBBF24" stroke-width="1.8" stroke-dasharray="4,2"/>
+    <text x="192" y="238" font-size="11.5" fill="#ECFDF5">• 食指扣住球杆并与拇指合拢</text>
+    <text x="192" y="258" font-size="11.5" fill="#ECFDF5">• 防止发力时球杆上飘偏移</text>
+    <text x="192" y="278" font-size="11.5" fill="#ECFDF5">• 杆身在环内顺滑无阻滞</text>
+    <text x="192" y="298" font-size="11" fill="#A7F3D0">适用：开球、长台发力、强低杆</text>
+
+    <rect x="16" y="320" width="324" height="24" rx="6" fill="#FEF3C7" stroke="#FDE68A"/>
+    <text x="26" y="336" font-size="11.5" font-weight="600" fill="#92400E">切记：整个击球过程手架像“钉子”一样固定不动</text>
+  </g>
+
+  <!-- PANEL 3: PENDULUM STROKE -->
+  <g transform="translate(780, 82)">
+    <rect width="356" height="354" rx="12" fill="#FFFFFF" stroke="#D8D0BE" stroke-width="1.5"/>
+    <rect width="356" height="36" rx="12" fill="#132A23"/>
+    <rect y="20" width="356" height="16" fill="#132A23"/>
+    <text x="16" y="24" font-size="14" font-weight="700" fill="#F8FAFC">3. 纯钟摆式运杆力学（侧视）</text>
+
+    <!-- Table edge -->
+    <rect x="16" y="258" width="150" height="14" rx="3" fill="#0D6E4F"/>
+    <rect x="16" y="272" width="150" height="8" fill="#5C3A21"/>
+
+    <!-- Cue ball -->
+    <circle cx="62" cy="244" r="14" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6"/>
+    <!-- Target follow through ghost -->
+    <circle cx="62" cy="244" r="14" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="2,2"/>
+
+    <!-- Horizontal cue level line -->
+    <line x1="26" y1="244" x2="338" y2="244" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+    <!-- Shoulder (fixed) -->
+    <circle cx="230" cy="116" r="10" fill="#1E293B"/>
+    <text x="196" y="98" font-size="11.5" font-weight="700" fill="#1E293B">肩关节固定</text>
+
+    <!-- Upper arm (stationary) -->
+    <line x1="230" y1="116" x2="262" y2="164" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- Elbow pivot -->
+    <circle cx="262" cy="164" r="9" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="276" y="160" font-size="11.5" font-weight="700" fill="#B45309">肘部支点</text>
+    <text x="276" y="175" font-size="10.5" fill="#64748B">（击球前不动）</text>
+
+    <!-- Pendulum arc -->
+    <path d="M 212 246 A 84 84 0 0 0 304 236" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="5,4"/>
+
+    <!-- Backswing forearm (dashed) -->
+    <line x1="262" y1="164" x2="296" y2="238" stroke="#94A3B8" stroke-width="6" stroke-linecap="round" stroke-dasharray="5,4"/>
+    <text x="292" y="218" font-size="10.5" fill="#64748B">慢拉停顿</text>
+
+    <!-- Contact forearm (90 deg vertical!) -->
+    <line x1="262" y1="164" x2="262" y2="244" stroke="#0D6E4F" stroke-width="8" stroke-linecap="round"/>
+    <!-- 90 degree mark -->
+    <rect x="252" y="234" width="10" height="10" fill="none" stroke="#0D6E4F" stroke-width="1.5"/>
+    <text x="248" y="274" font-size="11" font-weight="700" fill="#0D6E4F">击球瞬间 90°</text>
+
+    <!-- Follow-through forearm (gold) -->
+    <line x1="262" y1="164" x2="220" y2="240" stroke="#D97706" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+    <text x="172" y="218" font-size="10.5" font-weight="600" fill="#B45309">延伸送杆</text>
+
+    <!-- Cue stick -->
+    <rect x="78" y="240" width="234" height="7" rx="3" fill="url(#cueWood)" stroke="#6B4423" stroke-width="0.8"/>
+    <rect x="74" y="240" width="6" height="7" rx="1" fill="#2563EB"/>
+
+    <!-- Follow through distance indicator -->
+    <line x1="76" y1="292" x2="36" y2="292" stroke="#D97706" stroke-width="2.2" marker-end="url(#arrowGold)"/>
+    <text x="22" y="310" font-size="11" font-weight="600" fill="#B45309">穿透 10-15cm（延伸）</text>
+
+    <!-- Rhythm summary box -->
+    <rect x="16" y="320" width="324" height="24" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="26" y="336" font-size="11.5" font-weight="600" fill="#1E40AF">口诀：慢拉 → 停顿 0.3s → 平滑加速 → 保持收杆 1s</text>
+  </g>
+</svg>

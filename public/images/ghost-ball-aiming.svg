@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 480" width="1160" height="480" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="tableFelt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11825C"/>
+      <stop offset="100%" stop-color="#084E37"/>
+    </linearGradient>
+    <radialGradient id="redBall" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="55%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </radialGradient>
+    <radialGradient id="whiteBall" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </radialGradient>
+    <marker id="arrWhite" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FFFFFF"/>
+    </marker>
+    <marker id="arrGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <rect width="1160" height="480" rx="16" fill="#0F172A"/>
+  <text x="30" y="38" font-size="20" font-weight="700" fill="#F8FAFC">L2 准度核心：假想球瞄准法（Ghost Ball）与薄厚球参考角</text>
+  <text x="30" y="60" font-size="13" fill="#94A3B8">将“打进目标球”转化为“让母球球心撞击假想球球心”，再配合分数重叠法快速校准角度</text>
+
+  <!-- LEFT: MAIN TOP-DOWN GHOST BALL DIAGRAM -->
+  <g transform="translate(26, 78)">
+    <!-- Rail frame -->
+    <rect width="710" height="378" rx="14" fill="#4A2E1B" stroke="#784B2B" stroke-width="3"/>
+    <!-- Cushion green -->
+    <rect x="22" y="22" width="666" height="334" rx="8" fill="url(#tableFelt)"/>
+
+    <!-- Diamonds -->
+    <circle cx="188" cy="11" r="3.5" fill="#E2E8F0"/>
+    <circle cx="355" cy="11" r="3.5" fill="#E2E8F0"/>
+    <circle cx="522" cy="11" r="3.5" fill="#E2E8F0"/>
+    <circle cx="699" cy="189" r="3.5" fill="#E2E8F0"/>
+
+    <!-- Corner Pocket (Top Right) -->
+    <circle cx="678" cy="34" r="28" fill="#090D12" stroke="#D97706" stroke-width="2.5"/>
+    <circle cx="678" cy="34" r="4" fill="#FBBF24"/>
+    <text x="582" y="40" font-size="12" font-weight="700" fill="#FDE68A">袋口中心</text>
+
+    <!-- Line from Pocket Center through Object Ball to Ghost Ball -->
+    <!-- Pocket: (678, 34), Object Ball: (480, 148). Vector OB->Pocket = (198, -114), angle = -30 deg, unit = (0.866, -0.5) -->
+    <!-- Radius R = 26. Distance between centers = 52. Ghost Ball center = (480 - 52*0.866, 148 + 52*0.5) = (435, 174) -->
+    <!-- Contact Point = (480 - 26*0.866, 148 + 26*0.5) = (457.5, 161) -->
+
+    <!-- Extended aiming line from pocket through OB and Ghost Ball -->
+    <line x1="678" y1="34" x2="360" y2="218" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="7,5" opacity="0.85"/>
+    <!-- Arrow OB to pocket -->
+    <line x1="504" y1="134" x2="646" y2="52" stroke="#FFFFFF" stroke-width="3" marker-end="url(#arrWhite)"/>
+    <text x="545" y="128" font-size="12" font-weight="700" fill="#FFFFFF">目标球进球线</text>
+
+    <!-- Tangent Line (90 deg to OB->Pocket line, passing through Ghost Ball (435, 174)) -->
+    <!-- Perpendicular vector to (0.866, -0.5) is (0.5, 0.866) -->
+    <line x1="435" y1="174" x2="535" y2="347" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrCyan)"/>
+    <text x="536" y="334" font-size="12" font-weight="700" fill="#38BDF8">90° 分离角切线（中杆）</text>
+
+    <!-- Cue Ball at (130, 290) -> Ghost Ball (435, 174) -->
+    <!-- Angle of cue line = atan2(-116, 305) = -20.8 deg. Wait: let's make cut angle clean 30 deg! -->
+    <!-- OB->Pocket angle = -30 deg. For 30 deg cut angle, cue line approaches at angle 0 deg (horizontal)! -->
+    <!-- Let's place Cue Ball at (145, 174) so approach is horizontal (0 deg) -> exact 30 deg cut! -->
+    <line x1="145" y1="174" x2="424" y2="174" stroke="#FBBF24" stroke-width="3" marker-end="url(#arrGold)"/>
+    <!-- Extended cue aim line past ghost ball -->
+    <line x1="435" y1="174" x2="580" y2="174" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.65"/>
+
+    <!-- Cut Angle Arc (between 0 deg and -30 deg around Ghost Ball 435, 174) -->
+    <path d="M 520 174 A 85 85 0 0 0 509 131" fill="none" stroke="#FBBF24" stroke-width="2.5"/>
+    <text x="526" y="162" font-size="14" font-weight="700" fill="#FDE68A">切角 30°</text>
+
+    <!-- 90-degree square marker between OB line and Tangent line at Ghost Ball -->
+    <path d="M 452 164 L 462 181 L 445 191" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+
+    <!-- Object Ball #3 -->
+    <circle cx="480" cy="148" r="26" fill="url(#redBall)" stroke="#450A0A" stroke-width="1.5"/>
+    <circle cx="480" cy="148" r="10" fill="#FFFFFF"/>
+    <text x="480" y="153" text-anchor="middle" font-size="13" font-weight="800" fill="#0F172A">3</text>
+
+    <!-- Ghost Ball -->
+    <circle cx="435" cy="174" r="26" fill="#FFFFFF" fill-opacity="0.22" stroke="#FBBF24" stroke-width="2.5" stroke-dasharray="5,4"/>
+    <circle cx="435" cy="174" r="4" fill="#FBBF24"/>
+    <text x="364" y="142" font-size="12.5" font-weight="700" fill="#FDE68A">假想球位置</text>
+    <text x="352" y="158" font-size="11" fill="#FEF3C7">（紧贴目标球背面）</text>
+
+    <!-- Contact Point highlight -->
+    <circle cx="457.5" cy="161" r="5" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="457.5" y1="156" x2="430" y2="96" stroke="#FCA5A5" stroke-width="1.2"/>
+    <rect x="334" y="70" width="132" height="28" rx="6" fill="#7F1D1D" stroke="#FCA5A5" stroke-width="1"/>
+    <text x="400" y="88" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FEF2F2">撞击点（Contact Point）</text>
+
+    <!-- Cue Ball -->
+    <circle cx="145" cy="174" r="26" fill="url(#whiteBall)" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="145" cy="174" r="3" fill="#DC2626"/>
+    <text x="145" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#F8FAFC">母球（白球）</text>
+    <text x="275" y="164" text-anchor="middle" font-size="12" font-weight="700" fill="#FBBF24">球杆瞄准假想球中心</text>
+
+    <!-- Bottom tip -->
+    <rect x="36" y="294" width="388" height="48" rx="8" fill="#0F172A" fill-opacity="0.72" stroke="#334155"/>
+    <text x="50" y="314" font-size="12" font-weight="700" fill="#FDE68A">三步瞄准法：</text>
+    <text x="50" y="332" font-size="11.5" fill="#E2E8F0">① 从袋口穿过目标球心找撞击点 ② 后退一颗球半径定假想球心 ③ 俯身瞄准该点</text>
+  </g>
+
+  <!-- RIGHT: FRACTIONAL BALL OVERLAP CHEAT SHEET -->
+  <g transform="translate(756, 78)">
+    <rect width="378" height="378" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+    <text x="20" y="32" font-size="15" font-weight="700" fill="#F8FAFC">分数重叠速查表（视角的厚薄球）</text>
+    <text x="20" y="52" font-size="12" fill="#94A3B8">将目标球按可见重叠面积分档，快速对应切角：</text>
+
+    <!-- Row 1: Full ball 0 deg -->
+    <g transform="translate(20, 74)">
+      <rect width="338" height="62" rx="8" fill="#0F172A" stroke="#334155"/>
+      <circle cx="48" cy="31" r="20" fill="url(#redBall)"/>
+      <circle cx="48" cy="31" r="20" fill="#FFFFFF" fill-opacity="0.45" stroke="#FBBF24" stroke-width="2" stroke-dasharray="4,2"/>
+      <text x="104" y="27" font-size="13.5" font-weight="700" fill="#F8FAFC">满球（Full Ball）</text>
+      <text x="104" y="46" font-size="11.5" fill="#94A3B8">完全正对撞击，定杆/中推最佳角度</text>
+      <rect x="274" y="16" width="52" height="30" rx="6" fill="#0D6E4F"/>
+      <text x="300" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">0°</text>
+    </g>
+
+    <!-- Row 2: 3/4 ball ~15 deg -->
+    <g transform="translate(20, 146)">
+      <rect width="338" height="62" rx="8" fill="#0F172A" stroke="#334155"/>
+      <circle cx="42" cy="31" r="20" fill="url(#redBall)"/>
+      <circle cx="52" cy="31" r="20" fill="#FFFFFF" fill-opacity="0.45" stroke="#FBBF24" stroke-width="2" stroke-dasharray="4,2"/>
+      <text x="104" y="27" font-size="13.5" font-weight="700" fill="#F8FAFC">3/4 球（厚球）</text>
+      <text x="104" y="46" font-size="11.5" fill="#94A3B8">母球边缘对准目标球 1/4 处，极易走位</text>
+      <rect x="274" y="16" width="52" height="30" rx="6" fill="#0D6E4F"/>
+      <text x="300" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">~15°</text>
+    </g>
+
+    <!-- Row 3: 1/2 ball 30 deg -->
+    <g transform="translate(20, 218)">
+      <rect width="338" height="62" rx="8" fill="#0F172A" stroke="#F59E0B" stroke-width="1.5"/>
+      <circle cx="38" cy="31" r="20" fill="url(#redBall)"/>
+      <circle cx="58" cy="31" r="20" fill="#FFFFFF" fill-opacity="0.45" stroke="#FBBF24" stroke-width="2" stroke-dasharray="4,2"/>
+      <text x="104" y="27" font-size="13.5" font-weight="700" fill="#FDE68A">1/2 球（黄金参照角）</text>
+      <text x="104" y="46" font-size="11.5" fill="#CBD5E1">母球中心对准目标球外边缘，严格 30°</text>
+      <rect x="274" y="16" width="52" height="30" rx="6" fill="#D97706"/>
+      <text x="300" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">30°</text>
+    </g>
+
+    <!-- Row 4: 1/4 ball ~49 deg -->
+    <g transform="translate(20, 290)">
+      <rect width="338" height="62" rx="8" fill="#0F172A" stroke="#334155"/>
+      <circle cx="33" cy="31" r="20" fill="url(#redBall)"/>
+      <circle cx="63" cy="31" r="20" fill="#FFFFFF" fill-opacity="0.45" stroke="#FBBF24" stroke-width="2" stroke-dasharray="4,2"/>
+      <text x="104" y="27" font-size="13.5" font-weight="700" fill="#F8FAFC">1/4 球（薄球）</text>
+      <text x="104" y="46" font-size="11.5" fill="#94A3B8">切角大，需注意静电投掷与精准延伸</text>
+      <rect x="274" y="16" width="52" height="30" rx="6" fill="#B91C1C"/>
+      <text x="300" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">~49°</text>
+    </g>
+  </g>
+</svg>
